@@ -10,7 +10,6 @@
 "Tennis|Rosemary Gardens"
 ],
 "slots": [
-"Squash|Britannia|2026-12-17|21:20|Squash 40min",
 "Squash|Britannia|2026-12-18|06:00|Squash 40min",
 "Squash|Britannia|2026-12-18|06:40|Squash 40min",
 "Squash|Britannia|2026-12-18|07:20|Squash 40min",
@@ -120,10 +119,8 @@
 "Squash|Clissold Leisure Centre|2026-12-18|13:20|Squash 40min",
 "Squash|Clissold Leisure Centre|2026-12-18|14:00|Squash 40min",
 "Squash|Clissold Leisure Centre|2026-12-18|14:40|Squash 40min",
-"Squash|Clissold Leisure Centre|2026-12-18|15:20|Squash 40min",
 "Squash|Clissold Leisure Centre|2026-12-18|16:00|Squash 40min",
 "Squash|Clissold Leisure Centre|2026-12-18|20:00|Squash 40min",
-"Squash|Clissold Leisure Centre|2026-12-18|20:40|Squash 40min",
 "Squash|Clissold Leisure Centre|2026-12-18|21:20|Squash 40min",
 "Squash|Clissold Leisure Centre|2026-12-19|07:00|Squash 40min",
 "Squash|Clissold Leisure Centre|2026-12-19|07:40|Squash 40min",
@@ -211,7 +208,6 @@
 "Squash|Finsbury|2026-12-19|09:20|Squash Court 40min",
 "Squash|Finsbury|2026-12-19|10:00|Squash Court 40min",
 "Squash|Finsbury|2026-12-19|10:40|Squash Court 40min",
-"Squash|Finsbury|2026-12-19|11:20|Squash Court 40min",
 "Squash|Finsbury|2026-12-19|12:00|Squash Court 40min",
 "Squash|Finsbury|2026-12-19|12:40|Squash Court 40min",
 "Squash|Finsbury|2026-12-19|13:20|Squash Court 40min",
@@ -521,7 +517,6 @@
 "Tennis|Rosemary Gardens|2026-12-23|18:00|Rosemary Gardens Tennis"
 ],
 "reminders": [
-"Tennis|2026-W42",
 "Tennis|2026-W43",
 "Tennis|2026-W44",
 "Tennis|2026-W45",
