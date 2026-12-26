@@ -1,12 +1,7 @@
 # Free courts
-_Updated Sat 26 Dec 12:50. Tap a time to book._
+_Updated Sat 26 Dec 18:00. Tap a time to book._
 
 ## Squash
-
-**Sat 26 Dec**
-- Britannia: [13:20](https://bookings.better.org.uk/location/britannia-leisure-centre/squash-40min/2026-12-26/by-time) · [14:00](https://bookings.better.org.uk/location/britannia-leisure-centre/squash-40min/2026-12-26/by-time)
-- Clissold Leisure Centre: [13:00](https://bookings.better.org.uk/location/clissold-leisure-centre/squash-40min/2026-12-26/by-time) · [13:40](https://bookings.better.org.uk/location/clissold-leisure-centre/squash-40min/2026-12-26/by-time)
-- Sobell: [13:00](https://bookings.better.org.uk/location/sobell-leisure-centre/squash-40min/2026-12-26/by-time) · [13:40](https://bookings.better.org.uk/location/sobell-leisure-centre/squash-40min/2026-12-26/by-time) · [14:20](https://bookings.better.org.uk/location/sobell-leisure-centre/squash-40min/2026-12-26/by-time)
 
 **Sun 27 Dec**
 - Britannia: [09:20](https://bookings.better.org.uk/location/britannia-leisure-centre/squash-40min/2026-12-27/by-time) · [10:00](https://bookings.better.org.uk/location/britannia-leisure-centre/squash-40min/2026-12-27/by-time) · [10:40](https://bookings.better.org.uk/location/britannia-leisure-centre/squash-40min/2026-12-27/by-time) · [11:20](https://bookings.better.org.uk/location/britannia-leisure-centre/squash-40min/2026-12-27/by-time) · [12:00](https://bookings.better.org.uk/location/britannia-leisure-centre/squash-40min/2026-12-27/by-time) · [12:40](https://bookings.better.org.uk/location/britannia-leisure-centre/squash-40min/2026-12-27/by-time) · [13:20](https://bookings.better.org.uk/location/britannia-leisure-centre/squash-40min/2026-12-27/by-time) · [14:00](https://bookings.better.org.uk/location/britannia-leisure-centre/squash-40min/2026-12-27/by-time) · [14:40](https://bookings.better.org.uk/location/britannia-leisure-centre/squash-40min/2026-12-27/by-time) · [15:20](https://bookings.better.org.uk/location/britannia-leisure-centre/squash-40min/2026-12-27/by-time) · [16:00](https://bookings.better.org.uk/location/britannia-leisure-centre/squash-40min/2026-12-27/by-time)
@@ -38,8 +33,11 @@ _Updated Sat 26 Dec 12:50. Tap a time to book._
 - Clissold Leisure Centre: [09:20](https://bookings.better.org.uk/location/clissold-leisure-centre/squash-40min/2026-12-31/by-time) · [10:00](https://bookings.better.org.uk/location/clissold-leisure-centre/squash-40min/2026-12-31/by-time) · [10:40](https://bookings.better.org.uk/location/clissold-leisure-centre/squash-40min/2026-12-31/by-time) · [11:20](https://bookings.better.org.uk/location/clissold-leisure-centre/squash-40min/2026-12-31/by-time) · [12:00](https://bookings.better.org.uk/location/clissold-leisure-centre/squash-40min/2026-12-31/by-time) · [12:40](https://bookings.better.org.uk/location/clissold-leisure-centre/squash-40min/2026-12-31/by-time) · [13:20](https://bookings.better.org.uk/location/clissold-leisure-centre/squash-40min/2026-12-31/by-time) · [14:00](https://bookings.better.org.uk/location/clissold-leisure-centre/squash-40min/2026-12-31/by-time)
 - Sobell: [09:00](https://bookings.better.org.uk/location/sobell-leisure-centre/squash-40min/2026-12-31/by-time) · [09:40](https://bookings.better.org.uk/location/sobell-leisure-centre/squash-40min/2026-12-31/by-time) · [10:20](https://bookings.better.org.uk/location/sobell-leisure-centre/squash-40min/2026-12-31/by-time) · [11:00](https://bookings.better.org.uk/location/sobell-leisure-centre/squash-40min/2026-12-31/by-time) · [11:40](https://bookings.better.org.uk/location/sobell-leisure-centre/squash-40min/2026-12-31/by-time) · [12:20](https://bookings.better.org.uk/location/sobell-leisure-centre/squash-40min/2026-12-31/by-time) · [13:00](https://bookings.better.org.uk/location/sobell-leisure-centre/squash-40min/2026-12-31/by-time) · [13:40](https://bookings.better.org.uk/location/sobell-leisure-centre/squash-40min/2026-12-31/by-time) · [14:20](https://bookings.better.org.uk/location/sobell-leisure-centre/squash-40min/2026-12-31/by-time)
 
+- _Britannia: nothing listed online Sat 26 Dec, [check manually](https://bookings.better.org.uk/location/britannia-leisure-centre/squash-40min/2026-12-26/by-time)_
 - _Ironmonger Row: nothing listed online Sat 26 Dec, [check manually](https://bookings.better.org.uk/location/ironmonger-row-baths/squash-40min/2026-12-26/by-time)_
 - _Finsbury: nothing listed online Sat 26–Thu 31 Dec, [check manually](https://bookings.better.org.uk/location/finsbury-leisure-centre/squash-40min/2026-12-26/by-time)_
+- _Clissold Leisure Centre: nothing listed online Sat 26 Dec, [check manually](https://bookings.better.org.uk/location/clissold-leisure-centre/squash-40min/2026-12-26/by-time)_
+- _Sobell: nothing listed online Sat 26 Dec, [check manually](https://bookings.better.org.uk/location/sobell-leisure-centre/squash-40min/2026-12-26/by-time)_
 
 ## Tennis
 
@@ -59,6 +57,7 @@ _Updated Sat 26 Dec 12:50. Tap a time to book._
 - Britannia (rooftop): [09:00](https://bookings.better.org.uk/location/britannia-leisure-centre/tennis-court-outdoor/2026-12-31/by-time) · [10:00](https://bookings.better.org.uk/location/britannia-leisure-centre/tennis-court-outdoor/2026-12-31/by-time) · [11:00](https://bookings.better.org.uk/location/britannia-leisure-centre/tennis-court-outdoor/2026-12-31/by-time) · [12:00](https://bookings.better.org.uk/location/britannia-leisure-centre/tennis-court-outdoor/2026-12-31/by-time) · [13:00](https://bookings.better.org.uk/location/britannia-leisure-centre/tennis-court-outdoor/2026-12-31/by-time) · [14:00](https://bookings.better.org.uk/location/britannia-leisure-centre/tennis-court-outdoor/2026-12-31/by-time)
 
 - _Haggerston Park: nothing listed online Sat 26–Thu 31 Dec, [check manually](https://bookings.better.org.uk/location/hackney-parks/tennis-court-outdoor/2026-12-26/by-time)_
+- _Britannia (rooftop): nothing listed online Sat 26 Dec, [check manually](https://bookings.better.org.uk/location/britannia-leisure-centre/tennis-court-outdoor/2026-12-26/by-time)_
 - _Rosemary Gardens: nothing listed online Sat 26–Thu 31 Dec, [check manually](https://bookings.better.org.uk/location/islington-tennis-centre/rosemary-gardens-tennis/2026-12-26/by-time)_
 
 ## Check these yourself
