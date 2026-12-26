@@ -1,5 +1,5 @@
 # Free courts
-_Updated Fri 25 Dec 23:52. Tap a time to book._
+_Updated Sat 26 Dec 05:39. Tap a time to book._
 
 ## Squash
 
@@ -38,11 +38,8 @@ _Updated Fri 25 Dec 23:52. Tap a time to book._
 - Clissold Leisure Centre: [09:20](https://bookings.better.org.uk/location/clissold-leisure-centre/squash-40min/2026-12-31/by-time) · [10:00](https://bookings.better.org.uk/location/clissold-leisure-centre/squash-40min/2026-12-31/by-time) · [10:40](https://bookings.better.org.uk/location/clissold-leisure-centre/squash-40min/2026-12-31/by-time) · [11:20](https://bookings.better.org.uk/location/clissold-leisure-centre/squash-40min/2026-12-31/by-time) · [12:00](https://bookings.better.org.uk/location/clissold-leisure-centre/squash-40min/2026-12-31/by-time) · [12:40](https://bookings.better.org.uk/location/clissold-leisure-centre/squash-40min/2026-12-31/by-time) · [13:20](https://bookings.better.org.uk/location/clissold-leisure-centre/squash-40min/2026-12-31/by-time) · [14:00](https://bookings.better.org.uk/location/clissold-leisure-centre/squash-40min/2026-12-31/by-time)
 - Sobell: [09:00](https://bookings.better.org.uk/location/sobell-leisure-centre/squash-40min/2026-12-31/by-time) · [09:40](https://bookings.better.org.uk/location/sobell-leisure-centre/squash-40min/2026-12-31/by-time) · [10:20](https://bookings.better.org.uk/location/sobell-leisure-centre/squash-40min/2026-12-31/by-time) · [11:00](https://bookings.better.org.uk/location/sobell-leisure-centre/squash-40min/2026-12-31/by-time) · [11:40](https://bookings.better.org.uk/location/sobell-leisure-centre/squash-40min/2026-12-31/by-time) · [12:20](https://bookings.better.org.uk/location/sobell-leisure-centre/squash-40min/2026-12-31/by-time) · [13:00](https://bookings.better.org.uk/location/sobell-leisure-centre/squash-40min/2026-12-31/by-time) · [13:40](https://bookings.better.org.uk/location/sobell-leisure-centre/squash-40min/2026-12-31/by-time) · [14:20](https://bookings.better.org.uk/location/sobell-leisure-centre/squash-40min/2026-12-31/by-time)
 
-- _Britannia: nothing listed online Fri 25 Dec, [check manually](https://bookings.better.org.uk/location/britannia-leisure-centre/squash-40min/2026-12-25/by-time)_
-- _Ironmonger Row: nothing listed online Fri 25–Sat 26 Dec, [check manually](https://bookings.better.org.uk/location/ironmonger-row-baths/squash-40min/2026-12-25/by-time)_
-- _Finsbury: nothing listed online Fri 25–Thu 31 Dec, [check manually](https://bookings.better.org.uk/location/finsbury-leisure-centre/squash-40min/2026-12-25/by-time)_
-- _Clissold Leisure Centre: nothing listed online Fri 25 Dec, [check manually](https://bookings.better.org.uk/location/clissold-leisure-centre/squash-40min/2026-12-25/by-time)_
-- _Sobell: nothing listed online Fri 25 Dec, [check manually](https://bookings.better.org.uk/location/sobell-leisure-centre/squash-40min/2026-12-25/by-time)_
+- _Ironmonger Row: nothing listed online Sat 26 Dec, [check manually](https://bookings.better.org.uk/location/ironmonger-row-baths/squash-40min/2026-12-26/by-time)_
+- _Finsbury: nothing listed online Sat 26–Thu 31 Dec, [check manually](https://bookings.better.org.uk/location/finsbury-leisure-centre/squash-40min/2026-12-26/by-time)_
 
 ## Tennis
 
@@ -64,14 +61,13 @@ _Updated Fri 25 Dec 23:52. Tap a time to book._
 **Thu 31 Dec**
 - Britannia (rooftop): [09:00](https://bookings.better.org.uk/location/britannia-leisure-centre/tennis-court-outdoor/2026-12-31/by-time) · [10:00](https://bookings.better.org.uk/location/britannia-leisure-centre/tennis-court-outdoor/2026-12-31/by-time) · [11:00](https://bookings.better.org.uk/location/britannia-leisure-centre/tennis-court-outdoor/2026-12-31/by-time) · [12:00](https://bookings.better.org.uk/location/britannia-leisure-centre/tennis-court-outdoor/2026-12-31/by-time) · [13:00](https://bookings.better.org.uk/location/britannia-leisure-centre/tennis-court-outdoor/2026-12-31/by-time) · [14:00](https://bookings.better.org.uk/location/britannia-leisure-centre/tennis-court-outdoor/2026-12-31/by-time)
 
-- _Haggerston Park: nothing listed online Fri 25–Thu 31 Dec, [check manually](https://bookings.better.org.uk/location/hackney-parks/tennis-court-outdoor/2026-12-25/by-time)_
-- _Britannia (rooftop): nothing listed online Fri 25 Dec, [check manually](https://bookings.better.org.uk/location/britannia-leisure-centre/tennis-court-outdoor/2026-12-25/by-time)_
-- _Rosemary Gardens: nothing listed online Fri 25–Thu 31 Dec, [check manually](https://bookings.better.org.uk/location/islington-tennis-centre/rosemary-gardens-tennis/2026-12-25/by-time)_
+- _Haggerston Park: nothing listed online Sat 26–Thu 31 Dec, [check manually](https://bookings.better.org.uk/location/hackney-parks/tennis-court-outdoor/2026-12-26/by-time)_
+- _Rosemary Gardens: nothing listed online Sat 26–Thu 31 Dec, [check manually](https://bookings.better.org.uk/location/islington-tennis-centre/rosemary-gardens-tennis/2026-12-26/by-time)_
 
 ## Check these yourself
-- [Bethnal Green Gardens](https://tennistowerhamlets.com/book/courts/bethnal-green-gardens/2026-12-25) (tennis, Tower Hamlets)
-- [Victoria Park](https://tennistowerhamlets.com/book/courts/victoria-park/2026-12-25) (tennis, Tower Hamlets)
-- [Joe White Gardens](https://clubspark.lta.org.uk/AskeGardens/Booking/BookByDate#?date=2026-12-25&role=guest) (tennis)
-- [London Fields](https://clubspark.lta.org.uk/LondonFieldsPark/Booking/BookByDate#?date=2026-12-25&role=guest) (tennis)
-- [Hackney Downs](https://clubspark.lta.org.uk/HackneyDowns/Booking/BookByDate#?date=2026-12-25&role=guest) (tennis)
-- [Clissold Park](https://clubspark.lta.org.uk/ClissoldParkHackney/Booking/BookByDate#?date=2026-12-25&role=guest) (tennis)
+- [Bethnal Green Gardens](https://tennistowerhamlets.com/book/courts/bethnal-green-gardens/2026-12-26) (tennis, Tower Hamlets)
+- [Victoria Park](https://tennistowerhamlets.com/book/courts/victoria-park/2026-12-26) (tennis, Tower Hamlets)
+- [Joe White Gardens](https://clubspark.lta.org.uk/AskeGardens/Booking/BookByDate#?date=2026-12-26&role=guest) (tennis)
+- [London Fields](https://clubspark.lta.org.uk/LondonFieldsPark/Booking/BookByDate#?date=2026-12-26&role=guest) (tennis)
+- [Hackney Downs](https://clubspark.lta.org.uk/HackneyDowns/Booking/BookByDate#?date=2026-12-26&role=guest) (tennis)
+- [Clissold Park](https://clubspark.lta.org.uk/ClissoldParkHackney/Booking/BookByDate#?date=2026-12-26&role=guest) (tennis)
