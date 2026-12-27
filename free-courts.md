@@ -1,5 +1,5 @@
 # Free courts
-_Updated Sun 27 Dec 01:22. Tap a time to book._
+_Updated Sun 27 Dec 08:40. Tap a time to book._
 
 ## Squash
 
